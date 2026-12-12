@@ -4,7 +4,8 @@ A Chrome extension that tells you in a few seconds whether an Upwork job is wort
 
 Open a job on Upwork and click the extension icon. It shows the client's details, the **exact** number of proposals (Upwork only shows a range like "20 to 50"), and a 0–100 score with a verdict: **APPLY**, **MAYBE** or **SKIP**.
 
-<p align="center"><img src="docs/popup.png" width="330" alt="Popup showing an APPLY verdict with client and job details"></p>
+<img width="341" height="609" alt="image" src="https://github.com/user-attachments/assets/2d8df77b-893b-49f1-a4fc-7c6c2c1f368b" />
+
 
 > The data in the screenshot is made up.
 
