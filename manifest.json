@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Job Quick Score",
+  "version": "1.2.0",
+  "description": "Click the icon on an Upwork job to see client info, exact proposals and an apply score.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.upwork.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Upwork Job Quick Score",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
